@@ -6,8 +6,8 @@ Semantic textual similarity (STS) system with explainable token alignments. We f
 ## Installation
 Requirements: Python 3.10+, CPU is sufficient (GPU optional).
 ```bash
-git clone <your-repo>
-cd <your-project>
+git clone https://github.com/Octave-Horlin/sts-explainable-project.git
+cd sts-explainable-project
 python -m venv .venv
 .\.venv\Scripts\activate
 python -m pip install --upgrade pip
@@ -134,7 +134,6 @@ project/
 ## Future Work
 - Additional pooling/adapter variants for ablations.
 - More granular error categories and saliency-based explanations.
-- Dockerfile for reproducible deployment.
 
 ## References
 - Reimers & Gurevych, 2019. Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks.
